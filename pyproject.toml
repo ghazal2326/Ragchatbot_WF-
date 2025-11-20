@@ -1,0 +1,14 @@
+[project]
+name = "test-chatbot"
+version = "0.1.0"
+dependencies = [
+    "streamlit",
+    "langchain",
+    "langchain-community",
+    "langchain-core",
+    "plotly"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
